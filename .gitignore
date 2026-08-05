@@ -1,0 +1,8 @@
+﻿~$*
+*.asv
+*.autosave
+*.m~
+slprj/
+codegen/
+.DS_Store
+Thumbs.db
